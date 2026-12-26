@@ -1,17 +1,7 @@
-User-Agent: *
-Disallow: /page74342677.html
-Disallow: /victor-dogovor
-Disallow: /page74342679.html
-Disallow: /victor-foto-cookie
-Disallow: /tilda/form*
-Disallow: /tilda/rec*
-Disallow: /tilda/click*
-Disallow: /tilda/scroll*
-Disallow: /tilda/popup*
-Disallow: /tilda/cart*
-Disallow: /tilda/product*
-Disallow: /tilda/event*
-Disallow:
+User-agent: *
+Allow: /victorglobal/
+Disallow: /victorglobal/polit.html
+Disallow: /victorglobal/cookie.html
+Disallow: /victorglobal/404.html
 
-
-Sitemap: http://victorglobal.tilda.ws/sitemap.xml
+Sitemap: https:// elena15171575 .github.io/victorglobal/sitemap.xml
