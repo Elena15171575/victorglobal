@@ -1,1 +1,227 @@
-<html><head><meta name="robots" content="noindex"><title>Tilda</title></head><body style="background-color:#eee;"><table style="width:100%; height:100%;"><tr><td style="vertical-align: middle; text-align: center;"><a href="https://tilda.cc"><img src="//tilda.ws/img/logo404.png" border="0" alt="Tilda" /></a></td></tr></table></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Страница не найдена | Виктор Глобалл</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" type="image/png" href="images/favicon.png" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #080808;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    /* Шапка и меню */
+    header {
+      background-color: #080808;
+      border-bottom: 1px solid #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      gap: 24px;
+      margin: 0 auto;
+    }
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: opacity 0.2s;
+    }
+    .nav-links a:hover {
+      opacity: 0.7;
+    }
+    .nav-btn {
+      background-color: #111111;
+      color: #ffffff;
+      border: 1px solid #ffffff;
+      padding: 10px 22px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .nav-btn:hover {
+      background-color: #ffffff;
+      color: #080808;
+    }
+    /* Центральный блок 404 */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .error-code {
+      font-size: 120px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 8px;
+      color: #ffffff;
+      text-shadow: 0 0 35px rgba(255, 255, 255, 0.25);
+      margin-bottom: 20px;
+    }
+    .error-title {
+      font-size: 26px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .error-descr {
+      max-width: 480px;
+      font-size: 16px;
+      color: #aaaaaa;
+      margin-bottom: 36px;
+    }
+    .home-btn {
+      display: inline-block;
+      padding: 16px 36px;
+      background-color: #ffffff;
+      color: #080808;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      border: 1px solid #ffffff;
+      transition: background-color 0.2s, color 0.2s;
+    }
+    .home-btn:hover {
+      background-color: transparent;
+      color: #ffffff;
+    }
+    @media (max-width: 860px) {
+      .nav-container {
+        height: auto;
+        padding: 16px 20px;
+        flex-direction: column;
+      }
+      .nav-links {
+        justify-content: center;
+        gap: 14px;
+      }
+      .error-code {
+        font-size: 84px;
+      }
+      .error-title {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Верхнее меню -->
+  <header>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html">На главную</a></li>
+        <li><a href="index.html#ovictore">О фотографе</a></li>
+        <li><a href="index.html#yslugi">Услуги</a></li>
+        <li><a href="index.html#klassika">Классика</a></li>
+        <li><a href="index.html#galery">Необлур</a></li>
+        <li><a href="index.html#sotrud">Сотрудничество</a></li>
+        <li><a href="index.html#contacts">Контакты</a></li>
+      </ul>
+      <a href="https://t.me" target="_blank" class="nav-btn">Связаться</a>
+    </div>
+  </header>
+
+  <!-- Контент ошибки 404 -->
+  <main>
+    <div class="error-code">404</div>
+    <h1 class="error-title">Кадр не найден</h1>
+    <p class="error-descr">Возможно, эта страница растворилась на длительной выдержке или ссылка устарела. Вернитесь на главную, чтобы посмотреть галереи классики и необлура.</p>
+    <a href="index.html" class="home-btn">Вернуться на главную</a>
+  </main>
+
+  <!-- Подвал сайта САЙТЛАЙМ -->
+  <footer style="background-color: #080808; color: #ffffff; padding: 70px 20px; font-family: Arial, sans-serif; border-top: 1px solid #1a1a1a;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+      
+      <!-- Левая колонка: Логотип, реквизиты и авторские права -->
+      <div style="flex: 1 1 340px; max-width: 460px;">
+        <a href="https://saitlaim.ru" target="_blank" style="color: #ffffff; text-decoration: none; font-size: 24px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; display: inline-block; margin-bottom: 24px;">
+          САЙТЛАЙМ
+        </a>
+        <div style="color: #9e9e9e; font-size: 13px; line-height: 1.7;">
+          <div>ОГРН 324508100020542</div>
+          <div>ИНН 691505013783</div>
+          <div>ИП Воробьева Елена Борисовна</div>
+          <div>Мытищи</div>
+          <div style="margin-top: 14px; color: #cccccc;">
+            Сайт является собственностью и образцом студии <a href="https://saitlaim.ru" target="_blank" style="color: #ffffff; text-decoration: underline;">САЙТЛАЙМ</a>. Копирование запрещено.
+          </div>
+          <div style="margin-top: 8px; color: #777777;">
+            © Saitlaim. Печать и использование запрещены.
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая часть: две колонки со ссылками -->
+      <div style="display: flex; flex-wrap: wrap; gap: 60px;">
+        
+        <!-- Колонка Меню -->
+        <div>
+          <div style="font-size: 14px; font-weight: 700; color: #ffffff; margin-bottom: 18px; letter-spacing: 0.5px;">Меню</div>
+          <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 2.1;">
+            <li><a href="index.html#ovictore" style="color: #cccccc; text-decoration: none;">О фотографе</a></li>
+            <li><a href="index.html#yslugi" style="color: #cccccc; text-decoration: none;">Услуги</a></li>
+            <li><a href="index.html#klassika" style="color: #cccccc; text-decoration: none;">Галерея</a></li>
+            <li><a href="https://saitlaim.ru" target="_blank" style="color: #cccccc; text-decoration: none;">Автор сайта</a></li>
+          </ul>
+        </div>
+
+        <!-- Колонка РАЗНОЕ -->
+        <div>
+          <div style="font-size: 14px; font-weight: 700; color: #ffffff; margin-bottom: 18px; letter-spacing: 0.5px;">РАЗНОЕ</div>
+          <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 2.1;">
+            <li><a href="polit.html" style="color: #cccccc; text-decoration: none;">Соглашение</a></li>
+            <li><a href="cookie.html" style="color: #cccccc; text-decoration: none;">cookie</a></li>
+            <li><a href="tel:+79778005981" style="color: #cccccc; text-decoration: none;">Телефон 8(977)800-59-81</a></li>
+            <li><a href="https://t.me" target="_blank" style="color: #cccccc; text-decoration: none;">telegram</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Эффект фонарика за курсором -->
+  <script src="js/neon-cursor.js"></script>
+</body>
+</html>
